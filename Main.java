@@ -1,4 +1,23 @@
 package Employee;
+/*
+ Project: Employee Management System
+
+ - Created four classes: Company, FullTimeEmployee,
+   PartTimeEmployee and Main.
+
+ - To avoid code redundancy created two abstract classes:
+   Employee (for full-time and part-time employees) and
+   BaseFun (for common functionalities in employee and company).
+
+ - For security created interfaces for each class.
+
+ - Salary calculation is overloaded to support both
+   hours and days.
+
+ - Resign method is overridden in FullTimeEmployee
+   where employees must submit documents.
+
+*/
 
 public class Main {
     public static void main(String args[]) {
@@ -29,3 +48,4 @@ public class Main {
         }
     }
 }
+
